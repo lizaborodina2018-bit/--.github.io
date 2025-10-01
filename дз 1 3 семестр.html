@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Экспресс-погружение в английский</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="./images/Логотип.png" alt="Логотип" height="40">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#main">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#program">Программа</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#leading">Ведущие</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#questions">Вопросы</a>
+                    </li>
+                </ul>
+                <button class="btn btn-primary ms-3" data-bs-toggle="modal" data-bs-target="#connectionModal">
+                    <i class="fas fa-phone me-2"></i>Связаться
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="main py-5 mt-5" id="main">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-12 col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Экспресс-погружение в английский<br>14-16 мая</h1>
+                </div>
+                <div class="col-12 col-lg-6 text-center">
+                    <img src="./images/Правый блок.png" alt="Погружение в английский" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sliders-block py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Если вы:</h2>
+            
+            <div id="sliderCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#sliderCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#sliderCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#sliderCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#sliderCarousel" data-bs-slide-to="3"></button>
+                </div>
+                
+                <div class="carousel-inner rounded-3">
+                    <div class="carousel-item active">
+                        <img src="./images/4 (1).png" class="d-block w-100" alt="Слайд 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/3 (1).png" class="d-block w-100" alt="Слайд 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/1 (1).png" class="d-block w-100" alt="Слайд 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/2 (1).png" class="d-block w-100" alt="Слайд 4">
+</div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#sliderCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#sliderCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="program py-5" id="program">
+        <div class="container">
+            <h2 class="text-center mb-5">Программа</h2>
+            
+            <ul class="nav nav-tabs justify-content-center mb-4" id="programTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button">Вся программа</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day1-tab" data-bs-toggle="tab" data-bs-target="#day1" type="button">Первый день</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day2-tab" data-bs-toggle="tab" data-bs-target="#day2" type="button">Второй день</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day3-tab" data-bs-toggle="tab" data-bs-target="#day3" type="button">Третий день</button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="programTabContent">
+                <div class="tab-pane fade show active" id="all" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <span class="badge bg-primary mb-2">Первый день</span>
+                                    <h5 class="card-title">Правильное произношение</h5>
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Отработаем важные звуки</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Начнёте говорить понятно</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Исправим основные ошибки</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Много практики</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <span class="badge bg-success mb-2">Второй день</span>
+                                    <h5 class="card-title">Мнемотехники изучения слов</h5>
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Научимся быстрому запоминанию</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Забудете про 5 слов в день</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Сможете запоминать 100+ слов в день</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100">
+<div class="card-body">
+                                    <span class="badge bg-warning mb-2">Третий день</span>
+                                    <h5 class="card-title">Советы как быстро заговорить</h5>
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Лайфхаки за 17 лет практики</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Составите план изучения</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Узнаете об ошибках</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Розыгрыш подарков</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="day1" role="tabpanel">
+                    <div class="card">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-3">Первый день</span>
+                            <h4 class="card-title">Правильное произношение</h4>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Отработаем самые важные звуки в английском</li>
+                                <li class="list-group-item">Начнёте говорить так, чтобы вас понимали иностранцы</li>
+                                <li class="list-group-item">Исправим основные ошибки русскоговорящих</li>
+                                <li class="list-group-item">Будем много практиковаться!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="day2" role="tabpanel">
+                    <div class="card">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-3">Второй день</span>
+                            <h4 class="card-title">Мнемотехники изучения слов</h4>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Прямо в эфире научимся мнемотехнике быстрого запоминания слов</li>
+                                <li class="list-group-item">Вам больше не придётся учить по 5 слов в день</li>
+                                <li class="list-group-item">Сможете запоминать более 100 новых слов в день</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="day3" role="tabpanel">
+                    <div class="card">
+                        <div class="card-body">
+                            <span class="badge bg-warning mb-3">Третий день</span>
+                            <h4 class="card-title">Важные советы, как быстро заговорить</h4>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Раскрою все лайфхаки за 17 лет практики</li>
+                                <li class="list-group-item">Вы составите план эффективного изучения</li>
+                                <li class="list-group-item">Поймете, каких ошибок стоит избегать</li>
+                                <li class="list-group-item">Большой розыгрыш подарков от Школы</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="leading py-5 bg-light" id="leading">
+        <div class="container">
+            <h2 class="text-center mb-5">Ведущие</h2>
+            
+            <div class="row">
+                <div class="col-12 col-lg-3">
+<div class="nav flex-column nav-pills me-3" id="v-pills-tab" role="tablist">
+                        <button class="nav-link active" id="v-pills-tab1" data-bs-toggle="pill" data-bs-target="#v-pills-tab1-content">Ведущий 1</button>
+                        <button class="nav-link" id="v-pills-tab2" data-bs-toggle="pill" data-bs-target="#v-pills-tab2-content">Ведущий 2</button>
+                        <button class="nav-link" id="v-pills-tab3" data-bs-toggle="pill" data-bs-target="#v-pills-tab3-content">Ведущий 3</button>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-9">
+                    <div class="tab-content" id="v-pills-tabContent">
+                        <div class="tab-pane fade show active" id="v-pills-tab1-content">
+                            <img src="images/Frame 10 (1).png" class="img-fluid rounded" alt="Ведущий 1">
+                        </div>
+                        <div class="tab-pane fade" id="v-pills-tab2-content">
+                            <img src="images/Frame 10 (2).png" class="img-fluid rounded" alt="Ведущий 2">
+                        </div>
+                        <div class="tab-pane fade" id="v-pills-tab3-content">
+                            <img src="images/Frame 10 (3).png" class="img-fluid rounded" alt="Ведущий 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="rezerved py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">3 дня полноценного погружения в английский</h2>
+            <button class="btn btn-light btn-lg mb-3" data-bs-toggle="modal" data-bs-target="#applicationModal">Оставить заявку</button>
+            <p class="small">Нажимая на кнопку, вы соглашаетесь c политикой конфиденциальности</p>
+        </div>
+    </section>
+
+    
+    <section class="questions py-5" id="questions">
+        <div class="container">
+            <h2 class="text-center mb-5">Ответы на частые вопросы</h2>
+            
+            <div class="accordion" id="questionsAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#question1">
+                            Будет ли запись?
+                        </button>
+                    </h2>
+                    <div id="question1" class="accordion-collapse collapse show" data-bs-parent="#questionsAccordion">
+                        <div class="accordion-body">
+                            Да, запись будет готова через сутки после эфира. Но лучше присутствовать онлайн для получения ответов от ведущего.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question2">
+                            Это для новичков или продвинутого уровня?
+                        </button>
+                    </h2>
+                    <div id="question2" class="accordion-collapse collapse" data-bs-parent="#questionsAccordion">
+                        <div class="accordion-body">
+                            Интенсив будет особенно полезен новичкам для заложения фундамента. Для продолжающих - поможет закрыть пробелы.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question3">
+                            В каком формате будут проходить уроки?
+                        </button>
+                    </h2>
+<div id="question3" class="accordion-collapse collapse" data-bs-parent="#questionsAccordion">
+                        <div class="accordion-body">
+                            Уроки проходят онлайн в приложении школы.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question4">
+                            Будет ли полезен интенсив, если мне больше 60?
+                        </button>
+                    </h2>
+                    <div id="question4" class="accordion-collapse collapse" data-bs-parent="#questionsAccordion">
+                        <div class="accordion-body">
+                            Изучение английского полезно в любом возрасте как тренировка для мозга. Главное — комфортный темп.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <div class="toast-container position-fixed top-0 end-0 p-3">
+        <div id="successToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto">Успех!</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Заявка успешно отправлена!
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" id="applicationModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Новая заявка</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="needs-validation" novalidate id="applicationForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Ваше Имя</label>
+                            <input type="text" class="form-control" id="name" required>
+                            <div class="invalid-feedback">Пожалуйста, введите ваше имя</div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Ваш номер телефона</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                            <div class="invalid-feedback">Пожалуйста, введите номер телефона</div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Ваша электронная почта</label>
+                            <input type="email" class="form-control" id="email" required>
+                            <div class="invalid-feedback">Пожалуйста, введите корректный email</div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">
+                            <span class="spinner-border spinner-border-sm d-none me-2" id="submitSpinner"></span>
+                            Оставить заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-3 mb-4">
+                    <img src="./images/Логотип.png" alt="Логотип" class="mb-3" height="40">
+                    <p>Библиотека Библиотеки</p>
+                    <div class="social-links">
+<a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-3 mb-4">
+                    <h5>Контакты</h5>
+                    <p><i class="fas fa-phone me-2"></i>+46 (8) 4468-86-76</p>
+                    <p><i class="fas fa-envelope me-2"></i>student@churchill-school.com</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>Адрес организации</p>
+                </div>
+                
+                <div class="col-12 col-md-3 mb-4">
+                    <h5>Документы</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50 text-decoration-none">Договор оферты</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Политика обработки данных</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-12 col-md-3 mb-4">
+                    <h5>Дополнительно</h5>
+                    <div class="progress mb-2" style="height: 5px;">
+                        <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <small class="text-muted">Заполненность курса</small>
+                </div>
+            </div>
+            
+            <div class="row pt-4 border-top">
+                <div class="col-12 text-center">
+                    <p class="mb-0">2024 © Все права защищены. Копирование запрещено.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        
+        (function() {
+            'use strict'
+            var forms = document.querySelectorAll('.needs-validation')
+            Array.prototype.slice.call(forms).forEach(function(form) {
+                form.addEventListener('submit', function(event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    } else {
+                        event.preventDefault()
+                        var spinner = document.getElementById('submitSpinner')
+                        var submitBtn = form.querySelector('button[type="submit"]')
+                        
+                        spinner.classList.remove('d-none')
+                        submitBtn.disabled = true
+                        
+                        setTimeout(function() {
+                            var bootstrapModal = bootstrap.Modal.getInstance(document.getElementById('applicationModal'))
+                            bootstrapModal.hide()
+                            
+                            var toast = new bootstrap.Toast(document.getElementById('successToast'))
+                            toast.show()
+                            
+                            spinner.classList.add('d-none')
+                            submitBtn.disabled = false
+                            form.reset()
+                        }, 2000)
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+</body>
+</html>
